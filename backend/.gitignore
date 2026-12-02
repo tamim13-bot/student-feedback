@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.cache/
+coverage/
+models/**/*.onnx
+models/**/*.onnx_data
+models/**/tokenizer.json
